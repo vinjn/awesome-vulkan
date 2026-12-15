@@ -250,6 +250,7 @@ drm/kms.
   
 * Shaders
    *  [glslang](https://github.com/KhronosGroup/glslang) - Library for compiling glsl to spirv [BSD 3-Clause]
+   *  [OneShader](https://github.com/recursive-ai-oss/oneshader-csharp) - HLSL compiler for .NET in pure C# that compiles vertex, pixel and compute shaders to SPIR-V, Metal and WGSL during dotnet build, with matching C# bindings. [MIT or Apache-2.0] [website](https://recursiveai.org/oneshader/)
    *  [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross) - Library for reflection of spirv, simplify the creation of Vulkan pipeline layouts [ Apache-2.0 License]
 
 * Outdated ⚠️
