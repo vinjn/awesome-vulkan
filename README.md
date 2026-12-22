@@ -40,13 +40,11 @@ A curated list of awesome Vulkan libraries, debuggers and resources. Inspired by
 *  [For Android](https://developer.android.com/ndk/guides/graphics/index.html)
 
 ## Document
-*  [AMD](http://gpuopen.com/tag/vulkan/)
+*  [AMD](https://gpuopen.com/vulkan/)
     *  [Vulkan barriers explained](http://gpuopen.com/vulkan-barriers-explained/)
     *  [Vulkan Fast Paths](https://gpuopen.com/wp-content/uploads/2016/03/VulkanFastPaths.pdf)
     *  [Let Your Game Shine – Optimizing DirectX 12 and Vulkan Performance with AMD CodeXL	](https://gpuopen.com/wp-content/uploads/2016/03/Let_your_game_shine_optimizing_DirectX-12_and_Vulkan-performance_with_AMD_CodeXL.pdf)
     *  [D3D12 & Vulkan: Lessons Learned	 ](https://gpuopen.com/wp-content/uploads/2016/03/d3d12_vulkan_lessons_learned.pdf)
-    *  [Say Hello to a New Rendering API in Town!](http://gpuopen.com/say-hello/)
-    *  [Vulkan Renderpasses](http://gpuopen.com/vulkan-renderpasses/)
     *  [Performance tweets series: Barriers, fences, synchronization](http://gpuopen.com/performance-tweets-series-barriers-fences-synchronization/)
     *  [Using the Vulkan™ Validation Layers](http://gpuopen.com/using-the-vulkan-validation-layers/)
     *  [Most common mistakes in Vulkan apps](https://gpuopen.com/wp-content/uploads/2016/05/Most-common-mistakes-in-Vulkan-apps.pdf)
