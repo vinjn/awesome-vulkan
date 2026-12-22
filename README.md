@@ -102,6 +102,7 @@ A curated list of awesome Vulkan libraries, debuggers and resources. Inspired by
     * [VulkanHub](https://vkdoc.net) 
 
 ## Tutorial
+*  [CodeRigor Vulkan courses](https://coderigor.dev/courses/vulkan-1) - Three free C++ courses inspired by NeHe's lesson order, redone in Vulkan 1.3, from a cleared frame to shadow maps, with exercises compiled and graded online.
 *  [How to Learn Vulkan](https://www.jeremyong.com/c++/vulkan/graphics/rendering/2018/03/26/how-to-learn-vulkan.html) - Meta post on how to learn Vulkan
 *  [I Am Graphics And So Can You](https://www.fasterthan.life/blog/2017/7/11/i-am-graphics-and-so-can-you-part-1) - Blog post style tutorial for those new to graphics learning Vulkan.
 *  [Vulkan Game Engine Tutorial](https://www.youtube.com/watch?v=Y9U9IE0gVHA) - Tutorial series on making a vulkan game engine by Brendan Galea on YouTube.
